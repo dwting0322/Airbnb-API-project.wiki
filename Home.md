@@ -44,4 +44,4 @@ store = {
 }
 ```
 **Features List:**
-[CRUD List](https://github.com/dwting0322/Airbnb-API-project.wiki.git)
+[CRUD List](https://github.com/dwting0322/Airbnb-API-project/wiki/Features-List)
