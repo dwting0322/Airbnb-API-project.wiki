@@ -73,12 +73,16 @@ Home Page Demo User You will be able to test the feature without signing up by c
 Log in page
 ![image](https://user-images.githubusercontent.com/101853690/187105960-0857447d-ac82-440f-8deb-8b14653656e8.png)
 
+
 Sign up page
+
 ![image](https://user-images.githubusercontent.com/101853690/187105990-c762a3e6-e9f9-41ff-a184-5271466ab51c.png)
 
+
 Spot Detail
+
 ![image](https://user-images.githubusercontent.com/101853690/187106162-3b7b5edf-9f18-46de-bea1-c0bacbd6759e.png)
-![image](https://user-images.githubusercontent.com/101853690/187106191-4649ccdc-47c2-4199-991b-fd4899766cbc.png)
+![image](https://user-images.githubusercontent.com/101853690/187106297-48dfa5a4-433c-471d-bee5-2af8595c2941.png)
 
 
 
