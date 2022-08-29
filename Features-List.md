@@ -17,4 +17,4 @@ Spots
 Reviews
 
 * User can also leave comments for the listings.
-* Every new user can create, read, deleting their own reviews
+* Every user can create, read, deleting their own reviews
