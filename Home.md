@@ -79,11 +79,21 @@ Sign up page
 ![image](https://user-images.githubusercontent.com/101853690/187105990-c762a3e6-e9f9-41ff-a184-5271466ab51c.png)
 
 
-Spot Detail
+Home page
+![image](https://user-images.githubusercontent.com/101853690/187106417-ec37c8e8-f939-47ae-b93b-1985ed45c670.png)
+
+
+Spot Detail page
 
 ![image](https://user-images.githubusercontent.com/101853690/187106162-3b7b5edf-9f18-46de-bea1-c0bacbd6759e.png)
 ![image](https://user-images.githubusercontent.com/101853690/187106297-48dfa5a4-433c-471d-bee5-2af8595c2941.png)
 
 
+Managing Spots page
 
+![image](https://user-images.githubusercontent.com/101853690/187106488-1e233b3d-10ac-4a10-a5b0-fede451ea5c7.png)
+
+
+Managing Reviews page
+![image](https://user-images.githubusercontent.com/101853690/187106601-42d0c9ce-a1e6-4d54-bd16-c6d295893200.png)
 
