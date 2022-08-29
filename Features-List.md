@@ -1,4 +1,4 @@
-User Authentication
+# User Authentication
 
 * New User can create an account with a username, first name, last name, email address, and password. Once submitted with invalid data, user will be informed with the validations they fails to pass.
 * New user without an account can log in as a demo user.
@@ -8,13 +8,14 @@ User Authentication
 * Users can log out account anytime and redirect to the home page(only in the user by spot page), after that they will be asked to log in again.
 * if users log out account in user by review page, it will show the wording to ask them log in to see all their review.
 
-Spots
+# Feature 1: Spots
 
 * WonderlandBnB is an online homestay marketplace and every user can create a listing on their properties.
 * Every new user can create, updating, editing, deleting their own listings.
 * Spots (Full CRUD)
 
-Reviews
+# Feature 2: Reviews
 
-* User can also leave comments for the listings.
-* Every user can create, read, deleting their own reviews
+* Users can see all their reviews on different spots.
+* Users can create reviews for spots.
+* Users can delete the reviews they created.
