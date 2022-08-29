@@ -31,17 +31,27 @@ WonderlandBnB is web application inspired by Airbnb that it provides an online m
 store = {
     session: {},
     spots: {
-        spotId: {
-            spotData,
-            reviews:{
-                reviewId: {
-                        reviewData,
-                        user: {userData for who reviewed}
-                    }
-            },
-            images: {normalizedImageData}
-        },
-        optionalOrderedList: []
+       spotId: {
+           id,
+           ownerId,
+           address,
+           city,
+           lat,
+           lng,
+           name,
+           description,
+           price,
+           previewImage,
+        }
+    },
+    Reviews: {
+        Id: {
+            id,
+            userId,
+            spotId,
+            review,
+            stars
+        }
     }
 }
 ```
