@@ -55,7 +55,7 @@ store = {
     }
 }
 ```
-This Project is built with
+**This Project is built with**
 
 * JavaScript
 * PostgreSQL
