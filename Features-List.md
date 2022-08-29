@@ -7,16 +7,14 @@ User Authentication
 * Only logged-in users can address certain features, such as create, updating, editing, deleting listings, review, and etc.
 * Users can log out account anytime and redirect to the home page(only in the user by spot page), after that they will be asked to log in again.
 * if users log out account in user by review page, it will show the wording to ask them log in to see all their review.
+
 Spots
 
-WonderlandBnB is an online homestay marketplace and every user can create a listing on their properties.
-Every new user can create, updating, editing, deleting their own listings.
+* WonderlandBnB is an online homestay marketplace and every user can create a listing on their properties.
+* Every new user can create, updating, editing, deleting their own listings.
+* Spots (Full CRUD)
+
 Reviews
 
-User can also leave comments for the listings.
-
-Every new user can create, updating, editing, deleting their own reviews
-
-Spots (Full CRUD)
-
-Reviews (Create, Read, and Delete)
+* User can also leave comments for the listings.
+* Every new user can create, read, deleting their own reviews
