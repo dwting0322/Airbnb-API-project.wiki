@@ -1,6 +1,6 @@
-**My Project: WonderlandBnB **
+**My Project: WonderlandBnB**
 
-**Clone: AirBnB **
+**Clone: AirBnB**
 
 **Features: Spots Full CRUD, Reviews**
 
