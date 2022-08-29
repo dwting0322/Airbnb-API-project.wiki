@@ -66,3 +66,10 @@ This Project is built with
 
 **Features List:**
 [CRUD List](https://github.com/dwting0322/Airbnb-API-project/wiki/Features-List)
+
+Feature Directions:
+Home Page Demo User You will be able to test the feature without signing up by click on the "Demo User" button.
+
+Log in page
+![image](https://user-images.githubusercontent.com/101853690/187105853-e1a90678-f548-4e7c-a9e9-e91bbaf5350f.png)
+
