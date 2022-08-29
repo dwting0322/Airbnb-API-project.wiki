@@ -67,35 +67,35 @@ This Project is built with
 **Features List:**
 [CRUD List](https://github.com/dwting0322/Airbnb-API-project/wiki/Features-List)
 
-Feature Directions:
+### Feature Directions:
 Home Page Demo User You will be able to test the feature without signing up by click on the "Demo User" button.
 
-Log in page
+**Log in page**
 ![image](https://user-images.githubusercontent.com/101853690/187106795-fff2be67-170f-4cf5-a1e0-e491c5002b85.png)
 
 
-Sign up page
+**Sign up page**
 
 ![image](https://user-images.githubusercontent.com/101853690/187105990-c762a3e6-e9f9-41ff-a184-5271466ab51c.png)
 
 
-Home page
+**Home page**
 ![image](https://user-images.githubusercontent.com/101853690/187106417-ec37c8e8-f939-47ae-b93b-1985ed45c670.png)
 
 
-Spot Detail page
+**Spot Detail page**
 ![image](https://user-images.githubusercontent.com/101853690/187106162-3b7b5edf-9f18-46de-bea1-c0bacbd6759e.png)
 ![image](https://user-images.githubusercontent.com/101853690/187106297-48dfa5a4-433c-471d-bee5-2af8595c2941.png)
 
 
-Create Spot page
+**Create Spot page**
 ![image](https://user-images.githubusercontent.com/101853690/187106713-d9d822d2-d664-4a6b-8f30-4b260c38d416.png)
 
 
-Managing Spots page
+**Managing Spots page**
 ![image](https://user-images.githubusercontent.com/101853690/187106488-1e233b3d-10ac-4a10-a5b0-fede451ea5c7.png)
 
 
-Managing Reviews page
+**Managing Reviews page**
 ![image](https://user-images.githubusercontent.com/101853690/187106601-42d0c9ce-a1e6-4d54-bd16-c6d295893200.png)
 
