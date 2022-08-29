@@ -8,7 +8,7 @@ Scorecard: https://docs.google.com/spreadsheets/d/1PK5xCZTq7UD0w1m3HQNa9I8ar8yrR
 
 Github: https://github.com/dwting0322/Airbnb-API-project
 
-DB Schema: https://github.com/katyky14/AirBnB/wiki/Database-Schema
+DB Schema: https://github.com/dwting0322/Airbnb-API-project/wiki/Database-Schema
 
 Live Site: https://wonderlandbnb-api-project.herokuapp.com/
 
