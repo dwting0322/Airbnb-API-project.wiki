@@ -1,4 +1,6 @@
-Welcome to the Airbnb-API-project wiki!
+Welcome to the WonderlandBnB wiki!
+
+WonderlandBnB is web application inspired by Airbnb that it provides an online marketplace for lodging, primarily homestay for vacation rentals and tourism activities. [Click here to view WonderlandBnB live site.](https://wonderlandbnb-api-project.herokuapp.com/)
 
 **Backend API Readme:**
 
