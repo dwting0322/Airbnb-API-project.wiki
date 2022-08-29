@@ -1,3 +1,19 @@
+<!-- store = {
+    session: {},
+    spots: {
+        ...normalizedData, optionalOrderedList: []
+        },
+    reviewsForOneSpot: {
+        ...normalizedData, optionalOrderedList: []
+        },
+    bookings: {
+        ...normalizedData, optionalOrderedList: []
+        },
+    images: {
+        ...normalizedData, optionalOrderedList: []
+        }
+} -->
+```js
 store = {
     session: {},
     spots: {
@@ -24,3 +40,4 @@ store = {
         }
     }
 }
+```
