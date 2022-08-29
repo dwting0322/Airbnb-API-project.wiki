@@ -71,11 +71,10 @@ Feature Directions:
 Home Page Demo User You will be able to test the feature without signing up by click on the "Demo User" button.
 
 Log in page
-![image](https://user-images.githubusercontent.com/101853690/187105960-0857447d-ac82-440f-8deb-8b14653656e8.png)
+![image](https://user-images.githubusercontent.com/101853690/187106795-fff2be67-170f-4cf5-a1e0-e491c5002b85.png)
 
 
 Sign up page
-
 ![image](https://user-images.githubusercontent.com/101853690/187105990-c762a3e6-e9f9-41ff-a184-5271466ab51c.png)
 
 
@@ -84,13 +83,15 @@ Home page
 
 
 Spot Detail page
-
 ![image](https://user-images.githubusercontent.com/101853690/187106162-3b7b5edf-9f18-46de-bea1-c0bacbd6759e.png)
 ![image](https://user-images.githubusercontent.com/101853690/187106297-48dfa5a4-433c-471d-bee5-2af8595c2941.png)
 
 
-Managing Spots page
+Create Spot page
+![image](https://user-images.githubusercontent.com/101853690/187106713-d9d822d2-d664-4a6b-8f30-4b260c38d416.png)
 
+
+Managing Spots page
 ![image](https://user-images.githubusercontent.com/101853690/187106488-1e233b3d-10ac-4a10-a5b0-fede451ea5c7.png)
 
 
